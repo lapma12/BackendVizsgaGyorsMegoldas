@@ -1,0 +1,86 @@
+[
+  {
+    "ContainingType": "HalakAPI.Controllers.HalakController",
+    "Method": "AddNewHal",
+    "RelativePath": "Halak",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "addNewHalDto",
+        "Type": "HalakAPI.Models.Dtos.AddNewHalDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HalakAPI.Controllers.HalakController",
+    "Method": "UpdateHal",
+    "RelativePath": "Halak",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "updateHalDto",
+        "Type": "HalakAPI.Models.Dtos.UpdateHalDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HalakAPI.Controllers.HalakController",
+    "Method": "Delete",
+    "RelativePath": "Halak/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HalakAPI.Controllers.HalakController",
+    "Method": "GetFajMeretTo",
+    "RelativePath": "Halak/FajMeretTo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HalakAPI.Controllers.HorgaszokController",
+    "Method": "GetAllHorgaszok",
+    "RelativePath": "Horgaszok/All",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "HalakAPI.Controllers.HorgaszokController",
+    "Method": "GetHorgaszById",
+    "RelativePath": "Horgaszok/ById/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
